@@ -1,0 +1,14 @@
+{
+  "name": "mifx-quotes-service",
+  "version": "1.0.0",
+  "description": "Sample FX & commodities quotes service for the Antigravity Workshop",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

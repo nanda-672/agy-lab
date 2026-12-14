@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "jira": {
+      "serverUrl": "https://mcp.example.com/jira/",
+      "headers": {
+        "Authorization": "Bearer ${JIRA_TOKEN}"
+      },
+      "timeoutSeconds": 600
+    },
+    "cloudsql-readonly": {
+      "command": "node",
+      "args": ["./mcp/sql-server.js"],
+      "authProviderType": "google_credentials",
+      "tools": {
+        "read_query": { "eager": true }
+      }
+    }
+  }
+}
